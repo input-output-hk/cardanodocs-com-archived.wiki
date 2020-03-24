@@ -40,6 +40,22 @@
 1. Click the Theme picker button 
    * The site changes its color to the light theme, or the black theme, depending on what color the user has selected at the time of pressing the button
 				
+## Verify the "Search" functionality
+1. Click on a menu item from the top level menu. 
+  * The left hand side navigation menu appears. At the top of the left menu item the "Search bar" appears. 
+
+
+### Displaying search results to the user  
+1. Search for relevant content -> Enter text in the search bar and hit "Enter" or click the "Magnifier/Search" button:
+   * User is taken to the search results page and the "search bar" will move to the right hand side of the screen on the same level as the "Search" title from the search results page. 
+   
+2. Search for content that is not on site:
+   * If there is no search result zero search results will be displayed to the user and user can search again for other terms
+3. Inspect how the search results appear: 
+   * There is an information message on the screen letting the user know how many results are displayed on the page from the total available number of results. 
+   * On the bottom of the page a "Next" button is present and once pressed will take the user to the next results page; also the message from above changes appropriately showing the correct number of results.
+
+ 
 
 -----------------------------------------------------------------------------------------------------------
 # Non functional requirements
